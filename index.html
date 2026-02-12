@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Project Team</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .role-badge-scripter {
+            background: linear-gradient(135deg, #478cbf 0%, #2d5a87 100%);
+        }
+        
+        .role-badge-modeler {
+            background: linear-gradient(135deg, #e87d0d 0%, #c45a00 100%);
+        }
+        
+        .role-badge-presenter {
+            background: linear-gradient(135deg, #d24726 0%, #a33a1f 100%);
+        }
+        
+        .role-badge-leader {
+            background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+        }
+        
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .stagger-1 { animation-delay: 0.1s; }
+        .stagger-2 { animation-delay: 0.2s; }
+        .stagger-3 { animation-delay: 0.3s; }
+        .stagger-4 { animation-delay: 0.4s; }
+        
+        .tool-icon-bg {
+            background: rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .glass-card:hover .tool-icon-bg {
+            transform: scale(1.1) rotate(5deg);
+        }
+    </style>
+</head>
+<body class="min-h-screen text-white overflow-x-hidden">
+
+    <!-- Hero Section -->
+    <header class="relative pt-20 pb-32 px-4 sm:px-6 lg:px-8 text-center">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute -top-40 -right-40 w-80 h-80 bg-purple-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-float"></div>
+            <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-blue-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-float" style="animation-delay: 2s;"></div>
+            <div class="absolute top-40 left-1/2 w-80 h-80 bg-indigo-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-float" style="animation-delay: 4s;"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 mb-6 animate-fade-in">
+                <i data-lucide="users" class="w-4 h-4 text-indigo-400"></i>
+                <span class="text-sm font-medium text-gray-300">Meet the Creators</span>
+            </div>
+            
+            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight mb-6 animate-fade-in stagger-1 bg-clip-text text-transparent bg-gradient-to-r from-white via-gray-200 to-gray-400">
+                Our Project Team
+            </h1>
+            
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto animate-fade-in stagger-2 leading-relaxed">
+                Four passionate individuals bringing ideas to life through code, art, presentation, and vision.
+            </p>
+        </div>
+    </header>
+
+    <!-- Team Grid -->
+    <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <!-- Scripter - Godot -->
+            <article class="glass-card rounded-2xl p-6 animate-fade-in stagger-1 group cursor-pointer">
+                <div class="relative mb-6">
+                    <div class="aspect-square rounded-xl overflow-hidden bg-gray-800 relative">
+                        <img src="http://static.photos/technology/640x360/42" alt="Scripter" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-60"></div>
+                    </div>
+                    <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 tool-icon-bg p-3 rounded-full border border-white/20 shadow-xl">
+                        <i data-lucide="code-2" class="w-6 h-6 text-blue-400"></i>
+                    </div>
+                </div>
+                
+                <div class="text-center pt-2">
+                    <div class="role-badge-scripter inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold mb-3 shadow-lg">
+                        <i data-lucide="gamepad-2" class="w-3 h-3"></i>
+                        Scripter
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-white mb-1">Godot Expert</h3>
+                    <p class="text-blue-400 text-sm font-medium mb-4">GDScript & Game Logic</p>
+                    
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        Bringing game mechanics to life with clean code and optimized performance in Godot Engine.
+                    </p>
+                    
+                    <div class="flex justify-center gap-3 pt-2">
+                        <button class="p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-colors" title="GitHub">
+                            <i data-lucide="github" class="w-4 h-4 text-gray-300"></i>
+                        </button>
+                        <button class="p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-colors" title="Portfolio">
+                            <i data-lucide="globe" class="w-4 h-4 text-gray-300"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3D Modeler - Blender -->
+            <article class="glass-card rounded-2xl p-6 animate-fade-in stagger-2 group cursor-pointer">
+                <div class="relative mb-6">
+                    <div class="aspect-square rounded-xl overflow-hidden bg-gray-800 relative">
+                        <img src="http://static.photos/indoor/640x360/88" alt="3D Modeler" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-60"></div>
+                    </div>
+                    <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 tool-icon-bg p-3 rounded-full border border-white/20 shadow-xl">
+                        <i data-lucide="box" class="w-6 h-6 text-orange-400"></i>
+                    </div>
+                </div>
+                
+                <div class="text-center pt-2">
+                    <div class="role-badge-modeler inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold mb-3 shadow-lg">
+                        <i data-lucide="layers" class="w-3 h-3"></i>
+                        3D Modeler
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-white mb-1">Blender Artist</h3>
+                    <p class="text-orange-400 text-sm font-medium mb-4">Modeling & Animation</p>
+                    
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        Crafting immersive 3D worlds, characters, and assets with precision and artistic flair.
+                    </p>
+                    
+                    <div class="flex justify-center gap-3 pt-2">
+                        <button class="p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-colors" title="ArtStation">
+                            <i data-lucide="image" class="w-4 h-4 text-gray-300"></i>
+                        </button>
+                        <button class="p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-colors" title="Portfolio">
+                            <i data-lucide="globe" class="w-4 h-4 text-gray-300"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Presentor - PowerPoint -->
+            <article class="glass-card rounded-2xl p-6 animate-fade-in stagger-3 group cursor-pointer">
+                <div class="relative mb-6">
+                    <div class="aspect-square rounded-xl overflow-hidden bg-gray-800 relative">
+                        <img src="http://static.photos/office/640x360/15" alt="Presentor" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-60"></div>
+                    </div>
+                    <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 tool-icon-bg p-3 rounded-full border border-white/20 shadow-xl">
+                        <i data-lucide="monitor" class="w-6 h-6 text-red-400"></i>
+                    </div>
+                </div>
+                
+                <div class="text-center pt-2">
+                    <div class="role-badge-presenter inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold mb-3 shadow-lg">
+                        <i data-lucide="presentation" class="w-3 h-3"></i>
+                        Presentor
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-white mb-1">PowerPoint Pro</h3>
+                    <p class="text-red-400 text-sm font-medium mb-4">Visual Storytelling</p>
+                    
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        Transforming complex ideas into compelling visual narratives that captivate audiences.
+                    </p>
+                    
+                    <div class="flex justify-center gap-3 pt-2">
+                        <button class="p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-colors" title="LinkedIn">
+                            <i data-lucide="linkedin" class="w-4 h-4 text-gray-300"></i>
+                        </button>
+                        <button class="p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-colors" title="Email">
+                            <i data-lucide="mail" class="w-4 h-4 text-gray-300"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Idear - The Leader -->
+            <article class="glass-card rounded-2xl p-6 animate-fade-in stagger-4 group cursor-pointer ring-2 ring-indigo-500/50">
+                <div class="relative mb-6">
+                    <div class="absolute -top-2 -right-2 z-20">
+                        <div class="bg-indigo-500 text-white text-xs font-bold px-2 py-1 rounded-full shadow-lg flex items-center gap-1">
+                            <i data-lucide="crown" class="w-3 h-3"></i>
+                            LEAD
+                        </div>
+                    </div>
+                    <div class="aspect-square rounded-xl overflow-hidden bg-gray-800 relative">
+                        <img src="http://static.photos/people/640x360/99" alt="Idear" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-60"></div>
+                    </div>
+                    <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 tool-icon-bg p-3 rounded-full border border-indigo-400/50 shadow-xl shadow-indigo-500/20">
+                        <i data-lucide="lightbulb" class="w-6 h-6 text-yellow-400"></i>
+                    </div>
+                </div>
+                
+                <div class="text-center pt-2">
+                    <div class="role-badge-leader inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold mb-3 shadow-lg">
+                        <i data-lucide="target" class="w-3 h-3"></i>
+                        Idear
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-white mb-1">The Visionary</h3>
+                    <p class="text-indigo-400 text-sm font-medium mb-4">Project Leader</p>
+                    
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        The creative mastermind steering the project direction with innovative ideas and strategic leadership.
+                    </p>
+                    
+                    <div class="flex justify-center gap-3 pt-2">
+                        <button class="p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-colors" title="Contact">
+                            <i data-lucide="user" class="w-4 h-4 text-gray-300"></i>
+                        </button>
+                        <button class="p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-colors" title="Message">
+                            <i data-lucide="message-circle" class="w-4 h-4 text-gray-300"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- Team Stats -->
+        <div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto animate-fade-in" style="animation-delay: 0.6s;">
+            <div class="glass-card rounded-xl p-6 text-center">
+                <div class="text-3xl font-bold text-white mb-1">4</div>
+                <div class="text-sm text-gray-400">Team Members</div>
+            </div>
+            <div class="glass-card rounded-xl p-6 text-center">
+                <div class="text-3xl font-bold text-blue-400 mb-1">Godot</div>
+                <div class="text-sm text-gray-400">Game Engine</div>
+            </div>
+            <div class="glass-card rounded-xl p-6 text-center">
+                <div class="text-3xl font-bold text-orange-400 mb-1">Blender</div>
+                <div class="text-sm text-gray-400">3D Software</div>
+            </div>
+            <div class="glass-card rounded-xl p-6 text-center">
+                <div class="text-3xl font-bold text-indigo-400 mb-1">100%</div>
+                <div class="text-sm text-gray-400">Commitment</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-gray-900/50 backdrop-blur-lg mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <div class="text-gray-400 text-sm">
+                    © 2024 Project Team. Built with passion.
+                </div>
+                <div class="flex items-center gap-4">
+                    <span class="text-gray-500 text-xs">Tools we use:</span>
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="gamepad-2" class="w-5 h-5 text-blue-400" title="Godot"></i>
+                        <i data-lucide="box" class="w-5 h-5 text-orange-400" title="Blender"></i>
+                        <i data-lucide="presentation" class="w-5 h-5 text-red-400" title="PowerPoint"></i>
+                        <i data-lucide="lightbulb" class="w-5 h-5 text-yellow-400" title="Ideas"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
